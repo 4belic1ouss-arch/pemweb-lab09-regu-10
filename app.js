@@ -13,7 +13,7 @@ app.get('/', (req, res) => {
   });
 });
 
-// === AREA PENDAFTARAN RUTE MODUL TIM ===
+// === AREA PENDAFTARAN RUTE MODUL TIM (ANGGOTA) ===
 // (Rute modul buku dan anggota akan ditambahkan di bawah baris ini)
 const anggotaRoutes = require('./routes/anggotaRoutes');
 app.use('/api/anggota', anggotaRoutes);
