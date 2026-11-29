@@ -15,6 +15,7 @@ app.get('/', (req, res) => {
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
 // (Rute modul buku dan anggota akan ditambahkan di bawah baris ini)
+app.use('/api/latihan-2', (req, res) => res.json({ pesan: 'latihan 2' }));
 
 // Route Modul Buku
 const bukuRoutes = require('./routes/bukuRoutes');
