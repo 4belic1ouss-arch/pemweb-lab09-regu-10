@@ -14,9 +14,15 @@ app.get('/', (req, res) => {
 });
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
+// Modul Anggota: direktori anggota tersedia di /api/anggota
+// (Rute modul buku dan anggota akan ditambahkan di bawah baris ini)
+
+// Route Modul Buku
 const bukuRoutes = require('./routes/bukuRoutes');
-const anggotaRoutes = require('./routes/anggotaRoutes');
 app.use('/api/buku', bukuRoutes);
+
+// Route Modul Anggota
+const anggotaRoutes = require('./routes/anggotaRoutes');
 app.use('/api/anggota', anggotaRoutes);
 
 app.listen(PORT, () => {
