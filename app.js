@@ -14,16 +14,9 @@ app.get('/', (req, res) => {
 });
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
-// (Rute modul anggota ditambahkan oleh c)
-const anggotaRoutes = require('./routes/anggotaRoutes');
-app.use('/api/anggota', anggotaRoutes);
-
-// Route Modul Buku
 const bukuRoutes = require('./routes/bukuRoutes');
-app.use('/api/buku', bukuRoutes);
-
-// Route Modul Anggota
 const anggotaRoutes = require('./routes/anggotaRoutes');
+app.use('/api/buku', bukuRoutes);
 app.use('/api/anggota', anggotaRoutes);
 
 app.listen(PORT, () => {
