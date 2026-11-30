@@ -13,11 +13,6 @@ app.get('/', (req, res) => {
   });
 });
 
-// Simulasi bug produksi
-app.get('/bug', (req, res) => {
-  throw new Error('Simulasi Bug Produksi');
-});
-
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
 // Modul Anggota: direktori anggota tersedia di /api/anggota
 // (Rute modul buku dan anggota akan ditambahkan di bawah baris ini)
