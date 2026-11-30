@@ -14,6 +14,7 @@ app.get('/', (req, res) => {
 });
 
 // === AREA PENDAFTARAN RUTE MODUL TIM ===
+// Modul Anggota: direktori anggota tersedia di /api/anggota
 // (Rute modul buku dan anggota akan ditambahkan di bawah baris ini)
 
 // Route Modul Buku
